@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Background Color Changer</title>
+
+    <style>
+        body{
+            margin: 0;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .main{
+            text-align: center;
+        }
+
+        button{
+            padding: 10px 20px;
+            margin: 5px;
+            border: none;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="main">
+        <h1>Click a button to change background color</h1>
+
+        <button style="background-color: red; color: white;" onclick="red()">Red</button>
+        <button style="background-color: green; color: white;" onclick="green()">Green</button>
+        <button style="background-color: blue; color: white;" onclick="blue()">Blue</button>
+        <button style="background-color: orange;" onclick="orange()">Orange</button>
+        <br><br>
+        <button onclick="resetColor()">Reset</button>
+    </div>
+
+    <script>
+        function red() {
+            document.body.style.backgroundColor = "red"
+        }
+
+        function green() {
+            document.body.style.backgroundColor = "green"
+        }
+
+        function blue() {
+            document.body.style.backgroundColor = "blue"
+        }
+
+        function orange() {
+            document.body.style.backgroundColor = "orange"
+        }
+
+        function resetColor() {
+            document.body.style.backgroundColor = "white"
+        }
+    </script>
+
+</body>
+</html>
